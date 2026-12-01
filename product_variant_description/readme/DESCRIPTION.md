@@ -1,0 +1,1 @@
+Set sale, purchase and picking product description for each variant.
